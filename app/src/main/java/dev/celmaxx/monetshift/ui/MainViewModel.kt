@@ -60,7 +60,10 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
+       @JvmName("applyOptions")
     fun setOptions(o: ApplyOptions) { options = o; repo.setOptions(o) }
+
+    @JvmName("applyToken")
     fun setToken(t: String) { token = t; repo.setToken(t) }
 
     fun startNew() { editing = Mode(id = "m${System.currentTimeMillis()}", name = "") }
