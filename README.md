@@ -1,5 +1,5 @@
 # MonetShift
-(DO NOT BUILD, unstable. it will not brick your phone but will break systemui until restart, wait until v0.1.1 pls :p)
+> **DO NOT BUILD**, unstable. it will not brick your phone but will break systemui until restart, wait until v0.1.1 pls :p
 
 Root-powered **Material You mode switcher** for PixelOS. Swap your wallpaper (home and/or lock) and your Monet palette together, with one tap, a Quick Settings tile, or a MacroDroid / Tasker / `adb` trigger.
 
