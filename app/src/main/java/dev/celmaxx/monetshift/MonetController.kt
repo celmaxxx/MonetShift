@@ -26,7 +26,7 @@ class MonetController(private val root: RootShell, private val log: (String) -> 
     }
 
     fun merge(existing: String?, mode: Mode): String {
-        val o = try { JSONObject(existing ?: "{}") } catch (_: Exception) { JSONObject() }
+        val o = try { JSONObject(existing ?: "{}") } catch (e: Exception) { JSONObject() }
         when (mode.colorSource) {
             ColorSource.PRESET -> {
                 o.put(K_PALETTE, mode.seedHex.uppercase())
