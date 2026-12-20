@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- normal permission, auto-granted; lets WallpaperManager.setStream() work without root -->
     <uses-permission android:name="android.permission.SET_WALLPAPER" />
 
     <application
@@ -15,13 +14,11 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!-- long-press on the QS tile opens the app -->
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
             </intent-filter>
         </activity>
 
-        <!-- am start -n dev.celmaxx.monetshift/.ApplyModeActivity --es mode night -->
         <activity
             android:name=".ApplyModeActivity"
             android:exported="true"
@@ -39,7 +36,6 @@
             </intent-filter>
         </activity>
 
-        <!-- am broadcast -n dev.celmaxx.monetshift/.ModeReceiver -a dev.celmaxx.monetshift.action.APPLY_MODE --es mode night -->
         <receiver android:name=".ModeReceiver" android:exported="true">
             <intent-filter>
                 <action android:name="dev.celmaxx.monetshift.action.APPLY_MODE" />
